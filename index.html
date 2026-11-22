@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brightly | Modern Home &amp; Office Cleaning</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="main">
+            <a class="logo"><span class="logo-dot"></span>brightly</a>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle" aria-label="Toggle menu">
+            <label for="menu-toggle" class="menu-button" aria-hidden="true"><span></span></label>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#why-us">Why us</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+            </ul>
+            <div>
+                <a href="#book" class="btn btn-small">Book a clean</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-inner container">
+            <div class="hero-text">
+                <h1>A cleaner home, without lifting a finger.</h1>
+                <p>Vetted cleaners, plant-based products and a booking process that takes two minutes.
+                    Come home to a space that feels brand new.</p>
+                <div class="hero-actions">
+                    <a href="#book" class="primary-btn btn">Get a free quote</a>
+                    <a href="#services" class="secondary-btn btn">Explore services</a>
+                </div>
+            </div>
+
+
+            <div class="hero-visual">
+                <figure class="hero-photo">
+                    <img src="images/tile-home.jpg" alt="Two cleaners cleaning a modern living room">
+                </figure>
+                <div class="float-card fc1"><strong>4.9 / 5</strong><span>from 2,000+ homes</span></div>
+                <div class="float-card fc2"><span class="pulse"></span>
+                    <div><strong>Next slot: today 2 pm</strong><span>3 cleaners nearby</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TRUST TICKER (Flexbox, animated) -->
+    <div class="ticker">
+        <div class="ticker-track">
+            <span>Eco-friendly products</span><span>Background-checked cleaners</span><span>Fully
+                insured</span><span>Free re-clean in 24 hours</span>
+            <span aria-hidden="true">Eco-friendly products</span><span aria-hidden="true">Background-checked
+                cleaners</span><span aria-hidden="true">Fully
+                insured</span><span aria-hidden="true">Free re-clean in 24 hours</span>
+
+        </div>
+    </div>
+
+    <!-- ===== 2. ABOUT (Flexbox + Grid stats) ===== -->
+
+    <section id="About" class="section about">
+        <div class="container about-inner">
+
+            <div class="about-visual">
+                <figure class="about-img">
+                    <img src="images/Professional Cleaner in a Fresh Living Room.png"
+                        alt="Smiling Brightly cleaner holding a cloth" loading="lazy">
+                </figure>
+                <div class="about-badge" aria-hidden="true">
+                    <svg viewBox="0 0 120 120">
+                        <defs>
+                            <path id="ring" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" />
+                        </defs>
+                        <text>
+                            <textPath href="#ring" textLength="280" lengthAdjust="spacing">TRUSTED BY 2,000+ HOMES •
+                                SINCE 2019 •</textPath>
+                        </text>
+                    </svg>
+                    <span class="badge-core">&#10022;</span>
+                </div>
+            </div>
+            <div class="about-text">
+                <p class="tag">About us</p>
+                <h2>Your top choice for cleaning services</h2>
+                <p class="lead">Brightly began in 2019, when two friends tired of rushed cleaning services decided to do
+                    it properly. One mop, one van and a simple rule: treat every home like our own. Today our trained
+                    team looks after homes and offices across the city.</p>
+                <ul class="stats">
+                    <li><strong>6500+</strong>Projects completed</li>
+                    <li><strong>60+</strong>Expert cleaners</li>
+                    <li><strong>99%</strong>Satisfied customers</li>
+                </ul>
+                <p class="signature">Sara Alexander</p>
+                <p class="signature-role">Founder &amp; CEO</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3. SERVICES (Grid, dark)  -->
+
+    <section id="services" class="section dark services">
+        <div class="container">
+            <div class="head">
+                <div>
+                    <p class="tag">Our services</p>
+                    <h2>Explore our cleaning services</h2>
+                </div>
+                <a href="#book" class="btn btn-lime">View all services</a>
+            </div>
+            <div class="service-grid">
+                <article class="svc reveal">
+                    <img src="images/home-cleaning.jpg"
+                        alt="Professional cleaner wiping a coffee table in a bright modern living room" loading="lazy">
+                    <div class="svc-body">
+                        <h3>Home cleaning</h3>
+                        <p>Weekly or fortnightly visits that keep every room fresh and tidy.</p>
+                    </div>
+                    <a href="#book" class="arrow" aria-label="Book home cleaning">&#8599;</a>
+                </article>
+                <article class="svc reveal">
+                    <img src="images/kitchen-cleaning.jpg" alt="" loading="lazy">
+                    <div class="svc-body">
+                        <h3>Kitchen cleaning</h3>
+                        <p>Ovens, worktops and grout scrubbed, degreased and polished.</p>
+                    </div>
+                    <a href="#book" class="arrow" aria-label="Book kitchen cleaning">&#8599;</a>
+                </article>
+                <article class="svc reveal">
+                    <img src="images/office-cleaning.jpg"
+                        alt="Professional cleaner wiping a desk in a bright modern office" loading="lazy">
+                    <div class="svc-body">
+                        <h3>Office cleaning</h3>
+                        <p>Evening and weekend cleans so your team arrives to a tidy desk.</p>
+                    </div>
+                    <a href="#book" class="arrow" aria-label="Book office cleaning">&#8599;</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===== 4. WHY CHOOSE US (bento grid) ===== -->
+    <section id="why-us" class="section why">
+        <div class="container">
+            <div class="head">
+                <div>
+                    <p class="tag">Why choose us</p>
+                    <h2>Why choose Brightly for your cleaning needs?</h2>
+                </div>
+                <a href="#book" class="btn">Get a quote</a>
+            </div>
+            <div class="bento">
+                <article class="b b-photo">
+                    <img src="images/why-choose-brightly.jpg.jpg"
+                        alt="Two professional cleaners working together in a bright modern living room" loading="lazy">
+                    <span class="chip chip-1"><i class="dot"></i>House cleaning</span>
+                    <span class="chip chip-2"><i class="dot"></i>Office cleaning</span>
+                </article>
+                <article class="b b-sage"><span class="ico">$</span>
+                    <h3>Affordable price</h3>
+                    <p>Clear pricing with supplies and equipment always included.</p>
+                </article>
+                <article class="b b-lime"><span class="ico">&#9733;</span>
+                    <h3>Professional team</h3>
+                    <p>ID checked, insured and trained for 40 hours.</p>
+                </article>
+                <article class="b b-forest">
+                    <p class="big">15+</p>
+                    <h3>Years of experience</h3>
+                    <p>Fifteen years of combined cleaning know-how.</p>
+                </article>
+                <article class="b b-white"><span class="ico">&#9830;</span>
+                    <h3>Award winning</h3>
+                    <p>Voted best local cleaning service three years running.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+
+    <!--  6. HOW IT WORKS (Grid)  -->
+    <section id="process" class="section process">
+        <div class="container">
+            <div class="head center">
+                <div>
+                    <p class="tag">Our process</p>
+                    <h2>Here's how it works</h2>
+                </div>
+            </div>
+            <ol class="steps">
+                <li><span class="step-icon">1</span>
+                    <h3>Book a service</h3>
+                    <p>Choose rooms, size and extras in a short form.</p>
+                </li>
+                <li><span class="step-icon">2</span>
+                    <h3>Team arrives</h3>
+                    <p>Your vetted cleaner turns up on time with everything needed.</p>
+                </li>
+                <li><span class="step-icon">3</span>
+                    <h3>Cleaning process</h3>
+                    <p>We follow a room by room checklist you can customise.</p>
+                </li>
+                <li><span class="step-icon">4</span>
+                    <h3>Final result</h3>
+                    <p>Do a walk-through, pay securely online and enjoy the shine.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- 5. PRICING (Grid) -->
+
+    <section id="pricing" class="section section-forest">
+        <div class="container">
+            <h2 class="pricing-heading">Straight forward pricing</h2>
+            <p class="lead">No contracts and no hidden fees. Cancel or reschedule up to 24 hours before.</p>
+            <div class="price-grid">
+                <article class="plan">
+                    <h3>Fresh start</h3>
+                    <p class="amount">$59<small>/visit</small></p>
+                    <ul>
+                        <li>Up to 2 rooms</li>
+                        <li>Kitchen and bathroom</li>
+                        <li>2 hour visit</li>
+                    </ul><a href="#book" class="btn btn-line-dark">Choose plan</a>
+                </article>
+                <article class="plan plan-featured">
+                    <p class="badge">Most popular</p>
+                    <h3>Sparkle</h3>
+                    <p class="amount">$99<small>/visit</small></p>
+                    <ul>
+                        <li>Up to 4 rooms</li>
+                        <li>Inside fridge and windows</li>
+                        <li>3 hour visit</li>
+                    </ul><a href="#book" class="btn">Choose plan</a>
+                </article>
+                <article class="plan">
+                    <h3>Deep shine</h3>
+                    <p class="amount">$179<small>/visit</small></p>
+                    <ul>
+                        <li>Whole home</li>
+                        <li>Oven, grout and upholstery</li>
+                        <li>5 hour visit</li>
+                    </ul><a href="#book" class="btn btn-line-dark">Choose plan</a>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. REVIEWS: sticky-note wall (Grid) -->
+
+    <section id="reviews" class="section">
+        <div class="container">
+            <h2>Homes that feel the difference</h2>
+            <p class="rating-bar"><span class="stars" aria-label="5 out of 5 stars">★★★★★</span> 4.9 average from 2,000+
+                homes</p>
+            <div class="review-grid">
+                <blockquote class="note n1">
+                    <span class="room">Whole-flat clean</span>
+                    <p>Booking took two minutes and my flat has never looked this good.</p>
+                    <footer><span class="avatar">HS</span>Hira S.<span class="stars sm"
+                            aria-label="5 stars">★★★★★</span></footer>
+                </blockquote>
+                <blockquote class="note n2">
+                    <span class="room">Kitchen deep clean</span>
+                    <p>Punctual, polite and thorough. The oven looks brand new.</p>
+                    <footer><span class="avatar">OT</span>Omar T.<span class="stars sm"
+                            aria-label="5 stars">★★★★★</span></footer>
+                </blockquote>
+                <blockquote class="note n3">
+                    <span class="room">Weekly home clean</span>
+                    <p>Finally, cleaning products that don't make my cat sneeze.</p>
+                    <footer><span class="avatar">MP</span>Maya P.<span class="stars sm"
+                            aria-label="5 stars">★★★★★</span></footer>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. BOOKING (Grid) -->
+    <section id="book" class="section book-section">
+        <div class="container book">
+            <figure class="photo book-photo" data-label="family-home.jpg">
+                <img src="images/family-home.jpg" alt="Family relaxing together in a clean living room" loading="lazy"
+                    onerror="this.remove()">
+            </figure>
+            <div>
+                <h2>Spend the weekend living, not cleaning</h2>
+                <p class="lead">Tell us about your place and we'll send a free quote within the hour.</p>
+                <form class="form" action="#" method="post">
+                    <div class="row">
+                        <div><label for="name">Full name</label><input id="name" name="name" type="text" required></div>
+                        <div><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+                    </div>
+                    <label for="service">Service</label>
+                    <select id="service" name="service">
+                        <option>Home cleaning</option>
+                        <option>Deep cleaning</option>
+                        <option>Office cleaning</option>
+                        <option>Window cleaning</option>
+                    </select>
+                    <button type="submit" class="btn">Request my quote</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p class="logo"><span class="logo-dot"></span>brightly</p>
+            <ul class="footer-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#pricing">Pricing</a></li>
+                <li><a href="#book">Book</a></li>
+            </ul>
+            <p class="small">&copy; 2026 Brightly Cleaning Co.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
